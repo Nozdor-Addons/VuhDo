@@ -16,6 +16,7 @@ VUHDO_I18N_DRUIDS = "Druids";
 VUHDO_I18N_PRIESTS = "Priests";
 VUHDO_I18N_DEATH_KNIGHT = "Death Knights";
 VUHDO_I18N_DEMON_HUNTER = "Demon Hunters";
+VUHDO_I18N_MONK = "Monks";
 
 
 -- Group Model Names

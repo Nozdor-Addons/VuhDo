@@ -37,6 +37,7 @@ VUHDO_BUFF_GROUPS = {
 	["PRIEST"] = {};
 	["DEATHKNIGHT"] = {};
 	["DEMONHUNTER"] = {};
+	["MONK"] = {};
 };
 local VUHDO_BUFF_GROUPS = VUHDO_BUFF_GROUPS;
 

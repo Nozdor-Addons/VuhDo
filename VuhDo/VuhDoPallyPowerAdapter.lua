@@ -10,7 +10,9 @@ local VUHDO_CLASS_MAPPINGS = {
 	["7"] = "MAGE",
 	["8"] = "WARLOCK",
 	["9"] = "SHAMAN",
-	["10"] = "DEATHKNIGHT"
+	["10"] = "DEATHKNIGHT",
+	["12"] = "DEMONHUNTER",
+	["13"] = "MONK"
 };
 
 local VUHDO_CLASS_MAPPINGS_REV = {
@@ -23,7 +25,9 @@ local VUHDO_CLASS_MAPPINGS_REV = {
 	["MAGE"] = "7",
 	["WARLOCK"] = "8",
 	["SHAMAN"] = "9",
-	["DEATHKNIGHT"] = "10"
+	["DEATHKNIGHT"] = "10",
+	["DEMONHUNTER"] = "12",
+	["MONK"] = "13"
 };
 
 local VUHDO_BUFF_MAPPINGS = {

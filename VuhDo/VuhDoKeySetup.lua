@@ -50,7 +50,8 @@ local VUHDO_REZ_SPELLS_NAMES = {
 	[VUHDO_SPELL_ID_ANCESTRAL_SPIRIT] = true,
 	[VUHDO_SPELL_ID_REVIVE] = true,
 	[VUHDO_SPELL_ID_REBIRTH] = true,
-	[VUHDO_SPELL_ID_RESURRECTION] = true
+	[VUHDO_SPELL_ID_RESURRECTION] = true,
+	[VUHDO_SPELL_ID_RESUSCITATE] = true
 };
 
 function VUHDO_replaceMacroTemplates(aText, aUnit)

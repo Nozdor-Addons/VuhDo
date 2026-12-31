@@ -193,7 +193,7 @@
 
 	<Frame name="VuhDoBuffSetupClassTargetPanelTemplate" virtual="true">
 		<Size>
-			<AbsDimension x="229" y="315" />
+			<AbsDimension x="229" y="340" />
 		</Size>
 		<Anchors>
 			<Anchor point="TOPLEFT">
@@ -413,6 +413,25 @@
 				</Layers>
 			</Frame>
 
+			<Frame name="$parentMonksLabel" inherits="VuhDoLabelFrameTemplate">
+				<Size>
+					<AbsDimension x="75" y="32" />
+				</Size>
+				<Anchors>
+					<Anchor point="TOPLEFT">
+						<Offset>
+							<AbsDimension x="12" y="-278" />
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Layers>
+					<Layer>
+						<FontString name="$parentLabel" text="VUHDO_I18N_MONK" justifyH="LEFT" inherits="VuDoDefaultFontTemplate">
+						</FontString>
+					</Layer>
+				</Layers>
+			</Frame>
+
 			<Button name="$parentDruidsCombo" inherits="VuhDoNoModelComboBoxTemplate" id="1">
 				<Size>
 					<AbsDimension x="166" y="32" />
@@ -601,6 +620,24 @@
 					<Anchor point="TOPLEFT">
 						<Offset>
 							<AbsDimension x="72" y="-275" />
+						</Offset>
+					</Anchor>
+				</Anchors>
+				<Scripts>
+					<OnLoad>
+						self:SetAttribute("custom_function", VUHDO_buffWatchSetupDedicatedChanged);
+					</OnLoad>
+				</Scripts>
+			</Button>
+
+			<Button name="$parentMonksCombo" inherits="VuhDoNoModelComboBoxTemplate" id="1">
+				<Size>
+					<AbsDimension x="166" y="32" />
+				</Size>
+				<Anchors>
+					<Anchor point="TOPLEFT">
+						<Offset>
+							<AbsDimension x="72" y="-300" />
 						</Offset>
 					</Anchor>
 				</Anchors>

@@ -14,6 +14,7 @@ VUHDO_I18N_DRUIDS = "Друид";
 VUHDO_I18N_PRIESTS = "Жрец";
 VUHDO_I18N_DEATH_KNIGHT = "Рыцарь Смерти";
 VUHDO_I18N_DEMON_HUNTER = "Охотник на демонов";
+VUHDO_I18N_MONK = "Монах";
 
 -- Group Model Names
 VUHDO_I18N_GROUP = "Группа";
