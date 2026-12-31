@@ -110,7 +110,8 @@ local VUHDO_DEFAULT_RANGE_SPELLS = {
 	["DRUID"] = VUHDO_SPELL_ID_HEALING_TOUCH,
 	["PRIEST"] = VUHDO_SPELL_ID_LESSER_HEAL,
 	["DEATHKNIGHT"] = nil,
-	["DEMONHUNTER"] = nil
+	["DEMONHUNTER"] = nil,
+	["MONK"] = VUHDO_SPELL_ID_VIVIFY
 };
 
 local VUHDO_DEFAULT_SPELL_ASSIGNMENT = {
@@ -322,6 +323,24 @@ local VUHDO_CLASS_DEFAULT_SPELL_ASSIGNMENT = {
 		["shift3"] = {"shift-", "3", "menu"},
 		["shift4"] = {"shift-", "4", ""},
 		["shift5"] = {"shift-", "5", ""}
+	},
+
+	["MONK"] = {
+		["1"] = {"", "1", VUHDO_SPELL_ID_VIVIFY},
+		["2"] = {"", "2", VUHDO_SPELL_ID_RENEWING_MIST},
+		["3"] = {"", "3", "menu"},
+
+		["alt1"] = {"alt-", "1", "target"},
+		["alt2"] = {"alt-", "2", VUHDO_SPELL_ID_TIGERS_LUST},
+		["alt3"] = {"alt-", "3", "menu"},
+
+		["ctrl1"] = {"ctrl-", "1", VUHDO_SPELL_ID_DETOX},
+		["ctrl2"] = {"ctrl-", "2", VUHDO_SPELL_ID_LIFE_COCOON},
+		["ctrl3"] = {"ctrl-", "3", "menu"},
+
+		["shift1"] = {"shift-", "1", VUHDO_SPELL_ID_ENVELOPING_MIST},
+		["shift2"] = {"shift-", "2", VUHDO_SPELL_ID_SOOTHING_MIST},
+		["shift3"] = {"shift-", "3", "menu"}
 	},
 
 	["DRUID"] = {
@@ -2118,6 +2137,20 @@ VUHDO_DEFAULT_USER_CLASS_COLORS = {
 		["TR"] = 0.74,
 		["TG"] = 0.29,
 		["TB"] = 0.89,
+		["TO"] = 1,
+		["useText"] = true
+	},
+
+	[VUHDO_ID_MONK] = {
+		["R"] = 0,
+		["G"] = 1,
+		["B"] = 0.59,
+		["O"] = 1,
+		["useBackground"] = true,
+		["useOpacity"] = true,
+		["TR"] = 0.3,
+		["TG"] = 1,
+		["TB"] = 0.72,
 		["TO"] = 1,
 		["useText"] = true
 	},

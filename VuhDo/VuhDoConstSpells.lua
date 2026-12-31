@@ -75,6 +75,17 @@ VUHDO_SPELL_ID_WILD_GROWTH = GetSpellInfo(48438);
 VUHDO_SPELL_ID_IMPROVED_SHADOWFORM = GetSpellInfo(47569);
 VUHDO_SPELL_ID_CYCLONE = GetSpellInfo(33786);
 
+-- Monk (NOZDOR). Without the class in the client DBC the names stay empty, never nil:
+-- they are used as table keys below.
+VUHDO_SPELL_ID_VIVIFY = GetSpellInfo(116670) or "";
+VUHDO_SPELL_ID_SOOTHING_MIST = GetSpellInfo(115175) or "";
+VUHDO_SPELL_ID_ENVELOPING_MIST = GetSpellInfo(124682) or "";
+VUHDO_SPELL_ID_RENEWING_MIST = GetSpellInfo(115151) or "";
+VUHDO_SPELL_ID_LIFE_COCOON = GetSpellInfo(116849) or "";
+VUHDO_SPELL_ID_TIGERS_LUST = GetSpellInfo(116841) or "";
+VUHDO_SPELL_ID_DETOX = GetSpellInfo(115450) or "";
+VUHDO_SPELL_ID_RESUSCITATE = GetSpellInfo(115178) or "";
+
 ---------------------
 -- Buff categories --
 ---------------------

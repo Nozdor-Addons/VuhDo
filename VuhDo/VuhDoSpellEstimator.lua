@@ -24,7 +24,9 @@ VUHDO_GCD_SPELLS = {
 	["SHAMAN"] = GetSpellInfo(331), -- Healing Wave
 	["DRUID"] = GetSpellInfo(5185), -- Healing Touch
 	["PRIEST"] = GetSpellInfo(2050), -- Lesser Heal
-	["DEATHKNIGHT"] = GetSpellInfo(48266) -- Blood Presence
+	["DEATHKNIGHT"] = GetSpellInfo(48266), -- Blood Presence
+	["DEMONHUNTER"] = GetSpellInfo(162794), -- Chaos Strike
+	["MONK"] = GetSpellInfo(100780) -- Tiger Palm
 }
 
 local twipe = table.wipe;
@@ -223,6 +225,29 @@ VUHDO_SPELLS = {
 	[VUHDO_SPELL_ID_SWIFTMEND] = {
 		["target"] = VUHDO_SPELL_TARGET_TARGET,
 		["type"] = VUHDO_SPELL_TYPE_CAST
+	},
+
+	-- Monk
+	[VUHDO_SPELL_ID_VIVIFY] = {
+		["target"] = VUHDO_SPELL_TARGET_TARGET,
+		["type"] = VUHDO_SPELL_TYPE_CAST
+	},
+	[VUHDO_SPELL_ID_SOOTHING_MIST] = {
+		["target"] = VUHDO_SPELL_TARGET_TARGET,
+		["type"] = VUHDO_SPELL_TYPE_HOT
+	},
+	[VUHDO_SPELL_ID_ENVELOPING_MIST] = {
+		["target"] = VUHDO_SPELL_TARGET_TARGET,
+		["type"] = VUHDO_SPELL_TYPE_HOT
+	},
+	[VUHDO_SPELL_ID_RENEWING_MIST] = {
+		["target"] = VUHDO_SPELL_TARGET_TARGET,
+		["type"] = VUHDO_SPELL_TYPE_HOT
+	},
+	[VUHDO_SPELL_ID_LIFE_COCOON] = {
+		["target"] = VUHDO_SPELL_TARGET_TARGET,
+		["type"] = VUHDO_SPELL_TYPE_HOT,
+		["nohelp"] = true
 	},
 
 	-- Hunter

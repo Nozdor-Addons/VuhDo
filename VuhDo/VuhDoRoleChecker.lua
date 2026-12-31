@@ -218,6 +218,16 @@ function VUHDO_inspectLockRole()
 		else
 			VUHDO_INSPECTED_ROLES[tInfo["name"]] = 62; -- VUHDO_ID_RANGED_DAMAGE
 		end
+
+	elseif (VUHDO_ID_MONK == tClassId) then
+		-- 1 = Brewmaster, 2 = Mistweaver, 3 = Windwalker
+		if (tPoints1 > tPoints2 and tPoints1 > tPoints3) then
+			VUHDO_INSPECTED_ROLES[tInfo["name"]] = 60; -- VUHDO_ID_MELEE_TANK
+		elseif (tPoints2 > tPoints3) then
+			VUHDO_INSPECTED_ROLES[tInfo["name"]] = 63; -- VUHDO_ID_RANGED_HEAL
+		else
+			VUHDO_INSPECTED_ROLES[tInfo["name"]] = 61; -- VUHDO_ID_MELEE_DAMAGE
+		end
 	end
 
 	ClearInspectPlayer();
@@ -381,6 +391,14 @@ function VUHDO_determineRole(aUnit)
 
 	elseif (30 == tClassId) then -- VUHDO_ID_DEMON_HUNTER
 		return 61; -- VUHDO_ID_MELEE_DAMAGE
+
+	elseif (31 == tClassId) then -- VUHDO_ID_MONK
+		-- only the Mistweaver runs on mana
+		if (VUHDO_UNIT_POWER_MANA == UnitPowerType(aUnit)) then
+			return 63; -- VUHDO_ID_RANGED_HEAL
+		else
+			return 61; -- VUHDO_ID_MELEE_DAMAGE
+		end
 	end
 
 	return nil;
